@@ -1,0 +1,68 @@
+==============================================================================
+ Phase 9 synthesis report
+==============================================================================
+ Everything in this file is covered by the seal at the bottom. Any edit
+ invalidates it, and the grader then rejects the file.
+
+ Generated        2026-12-10 00:28:12 UTC
+ Flow             phase9-flow-2  (image ghcr.io/fdn1010/comparch-synth:2026.11)
+ Cell library     sky130_fd_sc_hd, typical corner (25 C, 1.80 V)
+ Clock            50 MHz (20 ns)
+ Cache setting    1 KB, 1-way (set by the flow)
+ Cache storage    cache 8 x 1050 bits, outside the design
+                  (the storage itself is not counted in area or power)
+
+ Area             1,222,416 um^2  (1.222 mm^2), 158,214 cells
+ Leakage power    0.384 uW
+
+ Program     Instructions    Cycles      IPC    Dynamic power
+ program_1          7,110    10,228   0.6952        36.735 mW
+ program_2          6,964     9,813   0.7097        36.400 mW
+ program_3          5,431     7,498   0.7243        36.913 mW
+ Overall           19,505    27,539   0.7083        36.682 mW
+
+ IPC = instructions / cycles. Overall IPC = total instructions / total cycles;
+ overall dynamic power = mean of the three programs.
+
+ Design fingerprint  3409fae62cae81296b6cb53a732698cecdc54e00282ba7afb6f92528a280b540
+ Source files (SHA-256):
+   d964e8f6ff2abcb89c28266ca999da0d73701eba123b1f455e9b8b00ed0ac6f3  alu.v
+   f4c139af5474b532bf22417b42f0440a9f92bf59e30df5daaa5ff35ac13e1831  cache/cache.v
+   375a899a9cbfa0a7a6dc5250804a252fb4afa6ab4b67c3262e486cd57a98ee57  cdb_arb.v
+   d4e08daeea1213b689dba45a761517b395f8be9c30b24d1d38030ea05886d672  decoder.v
+   0175b127a5f65412cd8b6b74b39675c3d0e2429b50480015e650b75cbe94db95  fpu.v
+   c7ec9bf6fd6f86a175667fd76c43e67402997c33d6230ed70e04994bc36ddc74  hart.v
+   4ee274aff504a9e8a98ccfc03c252e5ac0bc359acd59b32b5ac3f515de332f46  imm.v
+   4ea71f4b5d4d79a269dfafaa827674032291054159e4a0a52d916d16c02ec7cb  ooo_core.v
+   bd7c9fe8495a5e9356577c3bbd71afa4a54e5cee1a49b1dcb2a57553af92355a  rat.v
+   342fa45efbda9febb02ec4685a249c58b54c8c2cf8e3b1216f14f91ed34b60f2  rf.v
+   721f81e8b49dfa496a2ad785113e318413056755e67c1afe7f0234e117ecfa74  riscv_fv.v
+==============================================================================
+-----BEGIN SEALED RECORD-----
+eNp1Vl1vHDcS/CuLebIR7YpNNr/2zafoLsYlTs4fOfheBk2yuRp4tSPMjGQIgf/7NUcyIkgJBEgr
+Dlmsrq6u2T86mpj622vd7UFrjeB2YOCsy5SvuJ+XcaIDd/s/HhbaBz4t08Bztw9n3dehLFdyUln1
+7Zsc4uNRHoANGlD+HU91OKyH5UF/HNJE03237+Yv92BUX0s/5/6q9P2y9Erbix7ugtrJvk4OH8f8
+pb/haRhLfxJUrc66K5qW/oYmup4b7D9+/vXi3/2Ht/+7bOyFz8Wbi58uvy+cdZe/v7342P/2689v
+Lz53ezn/7tMv/X/ffP6wPv3t/eU/Lz9e/NRfvlsfvr/8cPmxf/Pjj++7PUJEo7AVVXgeDqe+DqcD
+TzfTcFqkAoMqVmKnM3EAHV1yOVlD3mgXQ+ZcskVWSgedyFNNrkZtdSAdVLKopMA6HHmtgo63uzvB
+LNEhh+pq1ZRyCjHLaecyxRgLqeKNV8CJQJsEFa3lmEJSioui7KrpHrt2vv5eIStmMJGqRY9CT6fa
+WuwT6qoQFUVhlaqNbFSpthCRrdVYklMMwUCDLKmnKa1wxlsKMVLMqZKSupyUqa0KCkmqqwmpkqOE
+yfksSmjG4HKxnmJgtr5rauax8PRQsCgUCjFLSWCSC7EkQkvegRWSJtoaEsdsVNJYoJigjGJSNgRX
+nNdNxJsH7RR4m0B74e8sgs4lJJekaBOdt9kUxRp1TFZhUAosO6uSPBB4LCna7sFbK1b2nGOSPhRX
+gyNBds7X4l1Gw86j0jFKeaY4LXSKV6wwRkzZuFKyR8Earq9XKGTWXkSpci9FDqJDzjUrk0UuFp2V
+nLKRRKOYpD2yYqoFW9gYXdEJ1DiOfR4nfsQjL61PtmDxkcRrpYrkFLRvxIzWUWYRQTqK0iCrSwRX
+wGWlOfvc5mqihypT8TlWDhgtiZOMddZLVUnWQSCRxL82MwNhTFBy0mS9FYuLZYy11KDqgyvETdI2
+rqmIoTildhm6YEljzDaI33PIOtfAYlwNrgLWCFyM+ETV1sZpmPNdX+9WPK+hBuCQsFWH0ZGm4oMF
+MaWBgBIdVpoqPfRZqLKvShtkAOlbJdFfhrYex6/PRtaKFFAdFBW9CbVI07gaLV6JphTBrE7aC0EK
+dSGliqV6cacSvRE1toJX1Due5mE8CeLNFc0ct211u5pxnK5pWbPlwCcWpbn0t0uWrVpptwW9BbVR
+aq+DxNXm08eL1SprwHaHqzzthvG8lhMoUOd5vJagy1fb+f60XO0bwA7aQB5pkfGe18g6Mn2R4/3X
+bm92wQQj3vSGt8qLcYQoHY9r/N7nNWu0tybKDN6f6HrI7ZTaKeNc0AZc8BKgw2leptu8SIEtyKNV
+VhZvctvplcSROA1VkBlwRmS+mcbD9zB+/NzD0xtB6ZbLz2/0BmXGo35+oQdQbW3h6UTH79vRuNZ0
+8ycVF2VImguU/AT3TIgIgPJGMvAgxPx1EMXEC4944hYvMWCt/7OCXj9lHQOYl6RNjA5E4xesnQT3
+X7CGAMH76J8IKGEk4qEsevD4nLayEa3Wf0tbg/fGBqef8DZPeXuMfyF2lFzUKoQXvC22N/0L3pJV
+Mrz2SeM1Sphj8MrJvLj4Um6pJkpe/A1vMYw0TxKtvU6n29MyXMtXC7nfmrZ/oeV2brkrjj/ywuLx
+ZRyPq6kGMfFwHOVLRPc203Q7b35/WNg8juEGcKc2rwrf8fH15tXc5kTeErC1Pm4PkqTCmuy2DNNy
+/7rF6Q2fppFKm0n3H9yi8tsDJ0BGeSHIhvtxvm9sPre/m9a0zavDsGzmK4KNDolMTmLczXsWEWY+
+2/zr3afN+e08nafhdJ5/+GEDZmd26nX37dv/AVSEr1I=
+SEAL 1b7065d87c1ea4004cbc1ebd2ba57727a5f0dd38ef04b4d2e6dcb80c428a3444
+-----END SEALED RECORD-----
